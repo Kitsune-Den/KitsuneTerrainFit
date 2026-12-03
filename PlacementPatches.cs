@@ -50,7 +50,7 @@ public static class PlacementPatches
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneTerrainFit] Fitting a player placement failed; placement left vanilla. {ex}");
+                KLog.Error($"[KitsuneTerrainFit] Fitting a player placement failed; placement left vanilla. {ex}");
             }
         }
 
@@ -65,7 +65,7 @@ public static class PlacementPatches
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneTerrainFit] Couldn't send the fitted density back to entity {placer}; they'll see it after the chunk reloads. {ex}");
+                KLog.Error($"[KitsuneTerrainFit] Couldn't send the fitted density back to entity {placer}; they'll see it after the chunk reloads. {ex}");
             }
         }
     }
@@ -82,7 +82,7 @@ public static class PlacementPatches
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneTerrainFit] Fitting a server placement failed; placement left vanilla. {ex}");
+                KLog.Error($"[KitsuneTerrainFit] Fitting a server placement failed; placement left vanilla. {ex}");
             }
         }
     }
